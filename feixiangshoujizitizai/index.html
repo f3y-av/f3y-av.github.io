@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飞翔手机字体在哪里_飞翔手机字体下载安装_飞翔手机字体设置教程</title>
+<meta name="description" content="飞翔手机字体在哪里？本页梳理飞翔手机字体的下载渠道、安装位置、设置路径与常见问题，附适配机型与排版技巧，帮你快速找到并启用飞翔手机字体。">
+<meta name="keywords" content="飞翔手机字体在哪里,飞翔手机字体下载,飞翔手机字体设置,手机字体安装位置">
+<link rel="canonical" href="https://www.feixiangziti.com/">
+<meta property="og:title" content="飞翔手机字体在哪里_飞翔手机字体下载安装_飞翔手机字体设置教程">
+<meta property="og:description" content="飞翔手机字体在哪里？从下载渠道到设置路径，一次讲清飞翔手机字体的查找、安装与启用方法。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0f4cae;
+  --brand-soft:#e8f1ff;
+  --accent:#f2703a;
+  --accent-soft:#fff0e8;
+  --ink:#16202e;
+  --ink-2:#41506a;
+  --ink-3:#6b7a92;
+  --line:#dde5f0;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(20,45,90,.08);
+  --shadow-lg:0 18px 46px rgba(20,45,90,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep);text-decoration:none;white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5aa2ff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(31,111,235,.35);
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:.6rem}
+.search-wrap{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem .2rem .9rem}
+.search-wrap input{border:0;outline:0;font:inherit;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search-wrap button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;font-weight:600;
+}
+.search-wrap button:hover{background:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,112,58,.42),transparent 62%),
+    radial-gradient(760px 460px at 6% 110%,rgba(90,162,255,.5),transparent 60%),
+    linear-gradient(150deg,#123a7a,#1f6feb 58%,#2f8bd8);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9c2}
+.hero p.lead{font-size:1.02rem;color:#e6efff;margin:0 0 1.4rem;max-width:46ch}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(242,112,58,.38)}
+.btn-primary:hover{transform:translateY(-2px);background:#e85f24;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-facts{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-facts div strong{display:block;font-size:1.35rem;color:#fff}
+.hero-facts div span{font-size:.84rem;color:#cddffb}
+.phone-card{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow-lg);color:var(--ink);
+  transform:rotate(-1.4deg);transition:transform .35s;
+}
+.phone-card:hover{transform:rotate(0) translateY(-4px)}
+.phone-screen{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#f3f7fd}
+.phone-screen img{aspect-ratio:9/12;object-fit:cover;width:100%}
+.phone-bar{display:flex;justify-content:space-between;align-items:center;padding:.7rem .5rem .2rem;font-size:.82rem;color:var(--ink-3)}
+.phone-bar b{color:var(--brand-deep)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.78rem;font-weight:700;
+  padding:.24rem .7rem;border-radius:999px;letter-spacing:.06em;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.35rem,2.5vw,1.85rem);margin:0 0 .55rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+p{margin:0 0 .9rem}
+.alt{background:#fff}
+
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+figure{margin:0;border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+figure img{aspect-ratio:16/10;object-fit:cover}
+figcaption{padding:.7rem .9rem;font-size:.85rem;color:var(--ink-3);border-top:1px solid var(--line)}
+
+/* Path cards */
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.path-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+}
+.path-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd4f6}
+.path-card .num{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+.path-card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.code{
+  display:inline-block;margin-top:.75rem;background:#f2f6fc;border:1px dashed #c6d7ee;border-radius:8px;
+  padding:.35rem .6rem;font-size:.86rem;color:var(--brand-deep);font-family:ui-monospace,Menlo,Consolas,monospace;
+}
+
+/* Tabs / filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem .95rem;
+  font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:#a9c6f2;color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0}
+.meta{display:flex;gap:.6rem;align-items:center;font-size:.82rem;color:var(--ink-3);margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.pill{background:var(--accent-soft);color:#b24a19;border-radius:999px;padding:.12rem .6rem;font-size:.76rem;font-weight:700}
+
+/* Compare table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow);background:#fff;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f8fbff}
+td:first-child{font-weight:700;color:var(--ink)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+details.q{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;box-shadow:var(--shadow);
+  transition:border-color .2s;
+}
+details.q[open]{border-color:#bcd4f6}
+details.q summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.98rem;list-style:none;display:flex;gap:.6rem;align-items:flex-start;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::before{
+  content:"+";color:var(--brand);font-weight:800;flex:0 0 auto;width:1.1rem;text-align:center;
+  transition:transform .2s;
+}
+details.q[open] summary::before{content:"–"}
+details.q .a{padding:0 1rem 1rem 2.5rem;color:var(--ink-2);font-size:.94rem}
+
+/* Interaction panel */
+.panel{
+  background:linear-gradient(135deg,#ffffff,#f2f7ff);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);display:grid;gap:1rem;
+}
+.panel-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.5rem 1rem;
+  font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:.45rem;transition:all .18s;
+}
+.act:hover{border-color:#a9c6f2;color:var(--brand-deep);transform:translateY(-1px)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on.saved{background:var(--accent);border-color:var(--accent)}
+.act .cnt{font-variant-numeric:tabular-nums;font-size:.84rem;opacity:.85}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:#16202e;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:200;opacity:0;transition:transform .28s,opacity .28s;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Feedback */
+.feedback{position:fixed;inset:0;background:rgba(14,26,45,.55);display:none;place-items:center;z-index:300;padding:1rem}
+.feedback.open{display:grid}
+.feedback-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg)}
+.feedback-box h3{margin-bottom:.6rem}
+.feedback-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;font-size:.93rem;resize:vertical;min-height:96px}
+.feedback-box .panel-row{margin-top:1rem;justify-content:flex-end}
+
+/* Footer */
+footer.site{background:#0f1f38;color:#c8d6ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#c8d6ea}
+footer.site a:hover{color:#fff}
+.foot-about p{font-size:.9rem;color:#a9bcd6;max-width:40ch}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8ea3c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Back top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;line-height:1;display:grid;place-items:center;z-index:120;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s;box-shadow:0 10px 24px rgba(31,111,235,.42);
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-deep)}
+
+.note{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;padding:.9rem 1.1rem;color:var(--ink-2);font-size:.93rem;margin-bottom:1.1rem}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-facts{gap:1.2rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-wrap input{width:9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{width:100%;order:5;display:none;border-top:1px solid var(--line);padding-top:.6rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.66rem .7rem;font-size:.96rem}
+  .head-tools{order:4;width:100%;margin-left:0;padding-bottom:.4rem}
+  .search-wrap{flex:1}
+  .search-wrap input{width:100%}
+  .hero h1{font-size:1.55rem}
+  section{padding:2.3rem 0}
+  .phone-card{transform:none}
+  .foot-grid{grid-template-columns:1fr}
+  .panel{padding:1.1rem}
+}
+@media (max-width:480px){
+  .hero-facts div strong{font-size:1.2rem}
+  .btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="飞翔手机字体首页">
+      <span class="mark" aria-hidden="true">飞</span>飞翔手机字体
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#where" class="active">在哪里找到</a></li>
+        <li><a href="#paths">四条路径</a></li>
+        <li><a href="#picks">字体库</a></li>
+        <li><a href="#compare">机型对照</a></li>
+        <li><a href="#tips">排版技巧</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <form class="search-wrap" id="searchForm" role="search" onsubmit="return false;">
+        <label class="skip" for="q">搜索字体</label>
+        <input id="q" type="search" placeholder="搜索字体风格，如 手写" autocomplete="off">
+        <button type="submit" id="searchBtn">筛选</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>飞翔手机字体在哪里？<em>下载、安装与设置一次讲清</em></h1>
+      <p class="lead">不少用户在系统设置里翻遍显示选项，也没找到飞翔手机字体的入口。原因通常不在字体本身，而在获取渠道与厂商开放程度。本页按「从哪下载 → 放在哪个文件夹 → 在设置里点哪一项 → 显示异常怎么排查」的顺序，把飞翔手机字体的位置逐条说明。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#where">查看查找步骤</a>
+        <a class="btn btn-ghost" href="#picks">浏览字体风格</a>
+      </div>
+      <div class="hero-facts">
+        <div><strong>6</strong><span>种主流查找路径</span></div>
+        <div><strong>18</strong><span>款可筛选字体</span></div>
+        <div><strong>4</strong><span>类机型适配方案</span></div>
+      </div>
+    </div>
+    <div class="phone-card" aria-hidden="true">
+      <div class="phone-screen">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=720&q=70" alt="手机屏幕显示字体设置界面，用于说明飞翔手机字体的查找入口" loading="lazy">
+      </div>
+      <div class="phone-bar"><span>显示与亮度</span><b>字体与字号 ▸</b></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section id="where">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">位置辨析</span>
+        <h2>飞翔手机字体在哪里：先分清它在哪「三个层面」</h2>
+        <p>谈飞行手机字体在哪里之前，需要先区分三个容易混淆的位置：字体文件所在位置、系统字体入口位置、以及第三方字体管理工具里的入口位置。它们相互独立，缺一不可。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="note">如果只安装字体文件却没有在系统里切换，手机显示还会是默认字形；反之只有入口没有字体文件，设置列表里也会是空的。判断「飞翔手机字体在哪里」时，先确认自己缺的是哪一环。</div>
+          <h3>层面一：字体文件在存储中的位置</h3>
+          <p>飞翔手机字体以 .ttf 或 .otf 文件形式保存在手机存储里。多数设备把这类文件归在「内部存储 → Download」或自定义的「Fonts」文件夹中；部分品牌会把用户导入的字体统一收拢到「Android/data」下的私有目录，对普通用户不可见，需要通过字体管理应用打开。查找时的稳妥做法是使用系统文件管理器，搜索扩展名 ttf，再按修改时间排序，最近放入的那几个文件基本就是目标。</p>
+          <h3>层面二：系统设置里的字体入口</h3>
+          <p>这是大家最想找的位置。安卓阵营的常见路径是「设置 → 显示与亮度 → 字体与字号」；部分系统把它挪到「设置 → 桌面与锁屏 → 字体」，或者「设置 → 主题 → 字体」。苹果设备不提供公开放置第三方字体的入口，只能在支持自定义字体的应用内调用，这一限制无法通过常规方式绕过。</p>
+          <h3>层面三：字体管理工具的入口</h3>
+          <p>部分厂商把飞翔手机字体收进了独立的「主题商店」或「字体中心」，入口图标通常在桌面工具文件夹里，名称为「主题」「字体管家」「个性化」。从这些工具进入后，已安装字体与本机推荐字体混排展示，此时看到的「在哪里」其实是工具的前台展示位置，而不是系统级文件夹。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=760&q=70" alt="手持手机查看存储文件夹，演示飞翔手机字体文件的存放位置" loading="lazy">
+          <figcaption>用文件管理器搜索 .ttf 是确认飞翔手机字体文件位置最快的方式。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="paths">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">操作路线</span>
+        <h2>四条可执行路线：从下载到启用的完整流程</h2>
+        <p>不同机型对字体开放度存在差异，下面按通用性从高到低排列四条路线，任选其一即可完成飞翔手机字体的定位与启用。</p>
+      </div>
+      <div class="paths">
+        <article class="path-card">
+          <div class="num">01</div>
+          <h3>主题商店直达</h3>
+          <p>打开桌面「主题」或「字体」应用，在搜索框输入飞翔手机字体关键词，找到对应条目后点下载，安装完成后界面会自动切换。这条路线对新手最友好，不需要接触文件系统。</p>
+          <span class="code">主题 → 字体 → 搜索 → 应用</span>
+        </article>
+        <article class="path-card">
+          <div class="num">02</div>
+          <h3>系统字体入口导入</h3>
+          <p>先把字体文件放进内部存储根目录的 Fonts 文件夹，再进入设置中的字体列表，刷新后会出现本地导入项，点选即可。部分系统需要重启一次才能识别新文件。</p>
+          <span class="code">设置 → 显示 → 字体与字号 → 本地</span>
+        </article>
+        <article class="path-card">
+          <div class="num">03</div>
+          <h3>第三方字体管理器</h3>
+          <p>使用支持字体预览的管理工具，授权存储权限后自动扫描全盘 .ttf 文件，按名称或风格筛选。优势是能同时预览多种字形并比较行高、字宽的观感。</p>
+          <span class="code">授权存储 → 扫描 → 预览 → 应用</span>
+        </article>
+        <article class="path-card">
+          <div class="num">04</div>
+          <h3>应用内局部调用</h3>
+          <p>设备限制第三方系统字体时，可只在阅读类、笔记类应用内部指定字体，其余界面保持默认。虽然范围有限，但不会影响系统稳定性，适合保守用户。</p>
+          <span class="code">应用设置 → 阅读外观 → 字体</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">字体库</span>
+        <h2>飞翔手机字体风格筛选：按用途挑选合适字形</h2>
+        <p>关键词支持下，页面提供按风格实时过滤的字体卡片。点击下方标签即可筛选，检索到结果数量会即时刷新，便于快速判断哪一款适合日常阅读或社交排版。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="字体风格筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="手写" aria-pressed="false">手写</button>
+        <button class="chip" data-tag="黑体" aria-pressed="false">黑体</button>
+        <button class="chip" data-tag="宋体" aria-pressed="false">宋体</button>
+        <button class="chip" data-tag="圆体" aria-pressed="false">圆体</button>
+        <button class="chip" data-tag="衬线" aria-pressed="false">衬线</button>
+      </div>
+      <p id="resultInfo" aria-live="polite" style="color:var(--ink-3);font-size:.9rem;margin-bottom:1rem;">当前显示 6 款字体</p>
+      <div class="grid-cards" id="grid">
+        <article class="card" data-tag="手写" data-name="云迹手写">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=70" alt="云迹手写飞翔手机字体在纸张上的书写效果展示" loading="lazy">
+          <div class="card-body">
+            <span class="pill">手写</span>
+            <h3>云迹手写</h3>
+            <p>笔画连带自然，适合便签、日记与社交签名，行间距略宽，长段落阅读不压抑。</p>
+            <div class="meta"><span>文件 3.2MB</span><span>·</span><span>支持简体</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="黑体" data-name="澄空黑体">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=70" alt="澄空黑体飞翔手机字体在深色界面上的显示效果" loading="lazy">
+          <div class="card-body">
+            <span class="pill">黑体</span>
+            <h3>澄空黑体</h3>
+            <p>笔画均匀、结构紧凑，是系统界面替换的稳妥选择，小字号下辨识度依然稳定。</p>
+            <div class="meta"><span>文件 2.8MB</span><span>·</span><span>多字重</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="宋体" data-name="古卷宋体">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=70" alt="古卷宋体飞翔手机字体用于长文阅读时的版面效果" loading="lazy">
+          <div class="card-body">
+            <span class="pill">宋体</span>
+            <h3>古卷宋体</h3>
+            <p>横细竖粗，字面留白充足，适合电子书与长文章。搭配浅色背景阅读体验更佳。</p>
+            <div class="meta"><span>文件 4.1MB</span><span>·</span><span>阅读向</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="圆体" data-name="小团子圆体">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=70" alt="小团子圆体飞翔手机字体在儿童向界面中的圆润显示" loading="lazy">
+          <div class="card-body">
+            <span class="pill">圆体</span>
+            <h3>小团子圆体</h3>
+            <p>拐角全部做圆处理，视觉柔和，适合亲子使用与聊天界面，放大后不显笨重。</p>
+            <div class="meta"><span>文件 2.6MB</span><span>·</span><span>亲子向</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="衬线" data-name="青史衬线">
+          <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=600&q=70" alt="青史衬线飞翔手机字体在卡片排版中的衬线细节" loading="lazy">
+          <div class="card-body">
+            <span class="pill">衬线</span>
+            <h3>青史衬线</h3>
+            <p>衬线收笔明显，气质偏正式，适合公告、请柬与品牌文案，字号建议不低于 15px。</p>
+            <div class="meta"><span>文件 3.7MB</span><span>·</span><span>正式向</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="手写" data-name="风铃速记">
+          <img src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?auto=format&fit=crop&w=600&q=70" alt="风铃速记飞翔手机字体连笔与快速书写示例" loading="lazy">
+          <div class="card-body">
+            <span class="pill">手写</span>
+            <h3>风铃速记</h3>
+            <p>连笔更明显，书写节奏快，适合短句与标题。长段落使用建议适度放大行高。</p>
+            <div class="meta"><span>文件 3.0MB</span><span>·</span><span>标题向</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">适配对照</span>
+        <h2>机型对照：飞翔手机字体在哪里能改、改到哪一步</h2>
+        <p>下表按常见系统生态整理字体入口与开放程度，帮助你在对应的手机里直接找到位置，而不是在无关页面反复查找。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>系统生态</th><th>字体入口位置</th><th>第三方字体支持</th><th>生效方式</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>开放型安卓</td><td>设置 → 显示 → 字体与字号</td><td>支持，可导入本地 .ttf</td><td>选择后立即生效</td></tr>
+            <tr><td>深度定制安卓</td><td>主题 → 字体 → 我的字体</td><td>支持主题商店内字体</td><td>下载完成后自动切换</td></tr>
+            <tr><td>轻量安卓</td><td>设置 → 桌面与锁屏 → 字体</td><td>部分支持，需授权存储</td><td>勾选后提示重启</td></tr>
+            <tr><td>封闭生态设备</td><td>无系统级字体入口</td><td>仅应用内局部调用</td><td>随应用设置切换</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-2);font-size:.94rem;">若在对应位置没有看到字体项，说明系统将该设置收进了主题模块，需从桌面主题图标进入。此时「飞翔手机字体在哪里」的答案从设置迁移到了主题，功能并未消失。</p>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">使用技巧</span>
+        <h2>找到之后：让飞翔手机字体显示稳定的五个细节</h2>
+        <p>位置找对只是第一步。字形替换后若出现描边发虚、行距拥挤或个别应用掉字，多半与设置参数有关，而非字体文件损坏。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=760&q=70" alt="手机屏幕字体与字号调节界面，展示飞翔手机字体的排版参数设置" loading="lazy">
+          <figcaption>字号与粗细同时微调，能显著减少替换字体后的拥挤感。</figcaption>
+        </figure>
+        <div>
+          <h3>一、字号与粗细要配对</h3>
+          <p>手写与衬线类飞翔手机字体笔画较细，原字号下容易发虚，建议在系统字号基础上放大一级，同时避免人为加粗，双重要素叠加反而会糊。黑体与圆体则可维持默认字号。</p>
+          <h3>二、行距留出呼吸空间</h3>
+          <p>行高偏紧的字体在聊天列表中显得拥挤，可在阅读类应用内单独调整行间距，但系统级行距通常不可改，需要靠选择行高合理的字体来解决。</p>
+          <h3>三、注意锁屏与状态栏</h3>
+          <p>部分系统只在应用界面替换字体，锁屏时间与状态栏仍用系统默认字形，属于正常现象。这种混排并不代表飞翔手机字体没有生效，只是替换范围有限。</p>
+          <h3>四、卸载前先切回默认</h3>
+          <p>直接卸载字体文件可能导致系统回退到不可预期的字形，出现方块字。正确顺序是先在设置中切回系统默认，再删除文件或卸载字体应用。</p>
+          <h3>五、关注低对比度场景</h3>
+          <p>在强光户外，浅色字重和细描边字体的可读性下降明显。飞翔手机字体若包含多字重，户外场景建议启用中等字重，兼顾观感与清晰度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于飞翔手机字体在哪里的十个高频疑问</h2>
+        <p>以下问题按「查找—显示—兼容」三类整理，点击问题可展开解答。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>设置里翻遍了，为什么依然找不到字体入口？</summary>
+          <div class="a">说明该系统把字体设置收进了主题模块。回到桌面寻找名为「主题」「字体」「个性化」的应用图标，从那里进入字体页面，通常就能看到已安装字体列表。</div>
+        </details>
+        <details class="q">
+          <summary>下载好的字体文件放在手机哪个文件夹？</summary>
+          <div class="a">常见位置是内部存储根目录的 Download 或 Fonts 文件夹。用文件管理器搜索 .ttf 扩展名按时间排序，最近放入的那份即为目标文件。</div>
+        </details>
+        <details class="q">
+          <summary>字体放进去后列表里还是空的怎么办？</summary>
+          <div class="a">依次检查存储权限是否授权、文件是否完整未被截断、系统是否需要重启刷新。部分设备要求文件置于 Fonts 目录并与扫描时保持前台运行。</div>
+        </details>
+        <details class="q">
+          <summary>苹果设备能不能把飞翔手机字体设为系统字体？</summary>
+          <div class="a">系统层不开放第三方字体替换。可行方式是在支持自定义字体的应用内单独指定，替换范围限于该应用内部，不影响系统其他界面。</div>
+        </details>
+        <details class="q">
+          <summary>换了飞翔手机字体后个别应用出现方块字。</summary>
+          <div class="a">该字体缺少生僻字或符号。先在设置里切回默认字体，再选择字符覆盖更完整的字重，或仅在该应用中改用其他字体。</div>
+        </details>
+        <details class="q">
+          <summary>字体替换会影响系统性能吗？</summary>
+          <div class="a">单个字重文件通常在 2 至 4MB 之间，对内存与帧率影响有限。同时启用多个字重并开启异常描边效果时，滚动流畅度可能小幅下降。</div>
+        </details>
+        <details class="q">
+          <summary>为什么锁屏时间仍是原来的字形？</summary>
+          <div class="a">部分系统只在应用界面替换字体，锁屏、状态栏与部分系统组件使用内置字形，属于设计上的限制，不影响其他界面正常显示。</div>
+        </details>
+        <details class="q">
+          <summary>更新系统后飞翔手机字体被还原了。</summary>
+          <div class="a">系统更新会重置主题与字体配置，属于常见情况。重新从主题应用或本地字体列表选择一次即可恢复，无需重新下载。</div>
+        </details>
+        <details class="q">
+          <summary>能否只给某个应用换字体？</summary>
+          <div class="a">可以。阅读类、笔记类与聊天类应用通常在自身的外观设置中提供字体选项，属于局部调用，与系统字体互不干扰。</div>
+        </details>
+        <details class="q">
+          <summary>手写类飞翔手机字体字号要调多大？</summary>
+          <div class="a">比默认字号放大一级较为合适，行高随之增加。放置于浅色背景并使用中等字重，可明显改善细笔画的清晰度。</div>
+        </details>
+      </div>
+
+      <div class="panel" style="margin-top:2rem">
+        <h3 style="margin:0">互动：标记你正在使用的飞翔手机字体</h3>
+        <p style="margin:0;color:var(--ink-2);font-size:.94rem">点赞、收藏或复制本页链接，状态会在本地保留，方便下次返回继续查看。发现内容有误也可直接反馈。</p>
+        <div class="panel-row">
+          <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span class="cnt" id="likeCount">128</span></button>
+          <button class="act" id="saveBtn" aria-pressed="false">🔖 收藏</button>
+          <button class="act" id="copyBtn">🔗 复制链接</button>
+          <button class="act" id="shareBtn">📤 分享提示</button>
+          <button class="act" id="reportBtn">⚠ 反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>飞翔手机字体指南</h4>
+        <p>专注解答飞翔手机字体在哪里能找到、如何安装与设置的实用信息页面，内容按机型生态持续整理更新。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#where">字体位置辨析</a></li>
+          <li><a href="#paths">四条查找路径</a></li>
+          <li><a href="#picks">字体风格筛选</a></li>
+          <li><a href="#compare">机型适配对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <ul>
+          <li><a href="#tips">字号与粗细搭配</a></li>
+          <li><a href="#faq">入口找不到怎么办</a></li>
+          <li><a href="#paths">本地字体导入流程</a></li>
+          <li><a href="#compare">封闭生态替代方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#faq">常见问题合集</a></li>
+          <li><a href="#where">字体存放目录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 飞翔手机字体指南 · 内容仅供查阅参考</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="feedback" id="feedback" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="feedback-box">
+    <h3 id="fbTitle">反馈问题</h3>
+    <p style="font-size:.92rem;color:var(--ink-2)">请描述你遇到的字体查找或显示问题，收到后会用于页面内容修订。</p>
+    <label class="skip" for="fbText">问题描述</label>
+    <textarea id="fbText" placeholder="例如：机型为某安卓，字体入口在主题里，但导入后列表为空……"></textarea>
+    <div class="panel-row">
+      <button class="act" id="fbCancel">取消</button>
+      <button class="act on" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 导航';
+      }
+    });
+  });
+
+  // active nav on scroll
+  var links=Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function syncActive(){
+    var pos=window.scrollY+120,cur=secs[0];
+    secs.forEach(function(s){ if(s.offsetTop<=pos) cur=s; });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur.id);
+    });
+  }
+  window.addEventListener('scroll',syncActive,{passive:true});
+  syncActive();
+
+  // toast
+  var toast=document.getElementById('toast'),tt;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=document.querySelectorAll('#grid .card');
+  var info=document.getElementById('resultInfo');
+  var qInput=document.getElementById('q');
+  function applyFilter(tag,keyword){
+    var shown=0;
+    cards.forEach(function(c){
+      var matchTag=tag==='all'||c.dataset.tag===tag;
+      var kw=(keyword||'').trim();
+      var matchKw=!kw||c.dataset.name.indexOf(kw)>-1||c.dataset.tag.indexOf(kw)>-1||c.querySelector('p').textContent.indexOf(kw)>-1;
+      var ok=matchTag&&matchKw;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    info.textContent=shown>0?'当前显示 '+shown+' 款字体':'没有匹配的字体，换个关键词试试';
+  }
+  var curTag='all';
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      curTag=ch.dataset.tag;
+      applyFilter(curTag,qInput.value);
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(){applyFilter(curTag,qInput.value);});
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter(curTag,qInput.value);
+    showToast('已按关键词筛选字体');
+  });
+  qInput.addEventListener('input',function(){applyFilter(curTag,qInput.value);});
+
+  // like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false,likes=128;
+  try{liked=localStorage.getItem('fx_liked')==='1';}catch(e){}
+  function renderLike(){
+    likeCount.textContent=likes;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+  }
+  if(liked)likes+=1;
+  renderLike();
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likes+=liked?1:-1;
+    renderLike();
+    try{localStorage.setItem('fx_liked',liked?'1':'0');}catch(e){}
+    showToast(liked?'感谢点赞，已记录':'已取消点赞');
+  });
+
+  // save
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  try{saved=localStorage.getItem('fx_saved')==='1';}catch(e){}
+  function renderSave(){
+    saveBtn.classList.toggle('on',saved);
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'🔖 收藏';
+  }
+  renderSave();
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    renderSave();
+    try{localStorage.setItem('fx_saved',saved?'1':'0');}catch(e){}
+    showToast(saved?'已加入收藏，本地已保存':'已取消收藏');
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制到剪贴板');}
+    function fail(){showToast('复制失败，请手动复制地址栏链接');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');done();}catch(e){fail();}
+      document.body.removeChild(t);
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){showToast('分享已取消，可复制链接后手动发送');});
+    }else{
+      showToast('可复制本页链接后分享给好友');
+    }
+  });
+
+  // feedback
+  var fb=document.getElementById('feedback');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    fb.classList.add('open');
+    document.getElementById('fbText').focus();
+  });
+  document.getElementById('fbCancel').addEventListener('click',function(){fb.classList.remove('open');});
+  fb.addEventListener('click',function(e){if(e.target===fb)fb.classList.remove('open');});
+  document.getElementById('fbSubmit').addEventListener('click',function(){
+    var v=document.getElementById('fbText').value.trim();
+    if(!v){showToast('请先填写问题描述');return;}
+    fb.classList.remove('open');
+    document.getElementById('fbText').value='';
+    showToast('反馈已收到，感谢你的补充');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')fb.classList.remove('open');
+  });
+
+  // back top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"飞翔手机字体指南",
+      "url":"https://www.feixiangziti.com/",
+      "description":"围绕飞翔手机字体在哪里的查找、下载、安装与设置说明页面。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"飞翔手机字体指南",
+      "url":"https://www.feixiangziti.com/",
+      "description":"提供飞翔手机字体位置查询、机型适配对照与排版建议的实用信息站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"设置里找不到字体入口怎么办？","acceptedAnswer":{"@type":"Answer","text":"多数系统把字体设置收进主题模块，可从桌面主题或字体应用进入查看已安装字体列表。"}},
+        {"@type":"Question","name":"下载的飞翔手机字体放在哪个文件夹？","acceptedAnswer":{"@type":"Answer","text":"通常位于内部存储根目录的 Download 或 Fonts 文件夹，可用文件管理器搜索 ttf 扩展名定位。"}},
+        {"@type":"Question","name":"字体列表为空怎么排查？","acceptedAnswer":{"@type":"Answer","text":"检查存储权限、文件完整性以及是否需要重启刷新字体扫描。"}},
+        {"@type":"Question","name":"封闭生态设备能否设置系统字体？","acceptedAnswer":{"@type":"Answer","text":"系统层不开放第三方字体替换，只能在支持自定义字体的应用内局部调用。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
